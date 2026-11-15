@@ -1,7 +1,7 @@
 // Conference data. Each deadline: date (YYYY-MM-DD), time (HH:MM, default 23:59), tz ('AoE' | 'UTC' | IANA zone),
 // status: 'announced' (official site) | 'provisional' (tentative / third-party listing) | 'estimated' (from last year's pattern)
-// Last checked: 1 Nov 2026
-window.LAST_CHECKED = "2026-11-01";
+// Last checked: 15 Nov 2026
+window.LAST_CHECKED = "2026-11-15";
 window.TOPICS = {
   aied:  { label: "AI in education",            color: "#0F8A7E" },
   la:    { label: "Learning analytics & EDM",   color: "#4C57C9" },
@@ -51,8 +51,8 @@ window.CONFERENCES = [
     ]
   },
   {
-    id: "educon27", country: "Romania", start: "2027-04-06", short: "EDUCON", rank: "C", year: 2027, name: "IEEE Global Engineering Education Conference",
-    topics: ["engd"], region: "Europe", place: "Timișoara, Romania", dates: "6–9 Apr 2027",
+    id: "educon27", country: "Romania", start: "2027-04-05", short: "EDUCON", rank: "C", year: 2027, name: "IEEE Global Engineering Education Conference",
+    topics: ["engd"], region: "Europe", place: "Politehnica University of Timișoara, Romania", dates: "5–9 Apr 2027",
     url: "https://educon-conference.org/2027",
     deadlines: [
       { label: "Abstracts (all paper formats)", date: "2026-10-30", status: "announced" },
@@ -68,8 +68,8 @@ window.CONFERENCES = [
   },
   {
     id: "gccce27", country: "Singapore", start: "2027-05-31", short: "GCCCE", year: 2027, name: "Global Chinese Conference on Computers in Education",
-    topics: ["tel"], region: "Asia", place: "Singapore", dates: "from 31 May 2027",
-    url: "https://easychair.org/cfp/topic?tid=235916",
+    topics: ["tel"], region: "Asia", place: "Singapore University of Social Sciences, Singapore", dates: "31 May – 3 Jun 2027",
+    url: "https://www.suss.edu.sg/gccce2027",
     deadlines: [ { label: "Papers", date: "2026-12-15", status: "announced" } ]
   },
   {
@@ -77,8 +77,8 @@ window.CONFERENCES = [
     topics: ["csed"], region: "Europe", place: "University of Glasgow, Scotland", dates: "12–14 Jul 2027",
     url: "https://iticse.acm.org/2027/",
     deadlines: [
-      { label: "Abstracts (mandatory)", date: "2027-01-11", status: "provisional", note: "Dates are marked provisional on the official site." },
-      { label: "Full papers", date: "2027-01-18", status: "provisional" }
+      { label: "Abstracts (mandatory)", date: "2027-01-11", status: "announced" },
+      { label: "Full papers", date: "2027-01-18", status: "announced" }
     ]
   },
   {
@@ -86,7 +86,7 @@ window.CONFERENCES = [
     topics: ["tel"], region: "Europe", place: "FH Dortmund, Germany", dates: "19–22 Jul 2027",
     url: "https://tc.computer.org/tclt/icalt-2027/",
     note: "ICALT has extended its deadline by 2–4 weeks in most recent years.",
-    deadlines: [ { label: "All papers (full, short, discussion, DC)", date: "2027-01-15", status: "announced" } ]
+    deadlines: [ { label: "All papers (full, short, discussion, DC)", date: "2027-01-15", tz: "America/Los_Angeles", status: "announced" } ]
   },
   {
     id: "idc27", country: "United States", start: "2027-06-21", short: "IDC", rank: "B", year: 2027, name: "ACM Interaction Design and Children",
@@ -105,33 +105,35 @@ window.CONFERENCES = [
   },
   {
     id: "aied27", country: "Australia", start: "2027-07-18", short: "AIED", rank: "A", year: 2027, name: "International Conference on Artificial Intelligence in Education",
-    topics: ["aied"], region: "Oceania", place: "Adelaide, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
-    url: "https://iaied.org/",
-    deadlines: [ { label: "Full & short papers", date: "2027-02-01", status: "estimated", note: "AIED 2026 closed 2 Feb; 2025 on 19 Feb." } ]
+    topics: ["aied"], region: "Oceania", place: "Adelaide Convention Centre, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
+    url: "https://www.aied-conference.org/2027/",
+    deadlines: [ { label: "Full & short papers", date: "2027-02-01", status: "estimated", note: "AIED 2026 closed 2 Feb; 2025 on 19 Feb. The 2027 call is \"coming soon\"." } ]
   },
   {
     id: "las27", country: "Australia", start: "2027-07-18", short: "L@S", rank: "B", year: 2027, name: "ACM Conference on Learning @ Scale",
     topics: ["la", "tel"], region: "Oceania", place: "Adelaide, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
-    url: "https://learningatscale.hosting.acm.org/",
+    url: "https://learningatscale.hosting.acm.org/las2027/call-for-papers/",
     deadlines: [
-      { label: "Abstracts", date: "2027-02-08", status: "estimated", note: "L@S 2026: abstracts 9 Feb, papers 16 Feb." },
-      { label: "Research papers", date: "2027-02-15", status: "estimated" }
+      { label: "Abstracts (research & WiP)", date: "2027-01-22", status: "announced", note: "Deadlines are final, with no extensions." },
+      { label: "Research papers", date: "2027-01-29", status: "announced" },
+      { label: "Demo papers", date: "2027-04-14", status: "announced" }
     ]
   },
   {
     id: "edm27", country: "Australia", start: "2027-07-18", short: "EDM", rank: "B", year: 2027, name: "International Conference on Educational Data Mining",
     topics: ["la"], region: "Oceania", place: "Adelaide, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
-    url: "https://educationaldatamining.org/",
+    url: "https://educationaldatamining.org/edm2027/important-dates/",
     deadlines: [
-      { label: "Abstracts", date: "2027-02-12", status: "estimated", note: "EDM 2025: abstracts 13 Feb, papers a week later." },
-      { label: "Full & short papers", date: "2027-02-19", status: "estimated" }
+      { label: "Abstracts (full & short papers)", date: "2027-02-08", status: "announced", note: "Deadlines are firm." },
+      { label: "Full, short & industry papers", date: "2027-02-15", status: "announced" },
+      { label: "Posters, demos & doctoral consortium", date: "2027-03-27", status: "announced" }
     ]
   },
   {
-    id: "fie27", country: "TBA", start: "2027-10-15", short: "FIE", rank: "C", year: 2027, name: "IEEE Frontiers in Education",
-    topics: ["engd", "csed"], region: "TBA", place: "Venue TBA", dates: "Oct 2027",
+    id: "fie27", country: "United States", start: "2027-10-10", short: "FIE", rank: "C", year: 2027, name: "IEEE Frontiers in Education",
+    topics: ["engd", "csed"], region: "Americas", place: "Dallas, Texas, USA", dates: "10–13 Oct 2027",
     url: "https://fie-conference.org/",
-    deadlines: [ { label: "Abstracts", date: "2027-02-01", status: "estimated", note: "FIE 2026 abstracts closed 2 Feb (extended)." } ]
+    deadlines: [ { label: "Abstracts", date: "2027-02-01", status: "estimated", note: "FIE 2026 abstracts were due 26 Jan, extended to 2 Feb." } ]
   },
   {
     id: "aect27", country: "TBA", start: "2027-10-20", short: "AECT", year: 2027, name: "AECT International Convention",
@@ -140,18 +142,18 @@ window.CONFERENCES = [
     deadlines: [ { label: "Proposals", date: "2027-02-16", tz: "America/Los_Angeles", status: "estimated", note: "AECT 2026 proposals closed 16 Feb, 11:59 pm Pacific, with no extension." } ]
   },
   {
-    id: "icer27", country: "TBA", start: "2027-08-10", short: "ICER", rank: "A", year: 2027, name: "ACM International Computing Education Research",
-    topics: ["csed"], region: "TBA", place: "Venue TBA", dates: "Aug 2027",
-    url: "https://icer.acm.org/",
+    id: "icer27", country: "United States", start: "2027-08-02", short: "ICER", rank: "A", year: 2027, name: "ACM International Computing Education Research",
+    topics: ["csed"], region: "Americas", place: "Sacramento, California, USA", dates: "2–5 Aug 2027",
+    url: "https://2027.icer.acm.org/",
     deadlines: [
-      { label: "Abstracts", date: "2027-03-12", status: "estimated", note: "ICER moved its deadlines 3–4 weeks earlier in 2026 and expects to keep that." },
-      { label: "Research papers", date: "2027-03-19", status: "estimated" }
+      { label: "Titles & abstracts", date: "2027-04-02", status: "announced" },
+      { label: "Research papers", date: "2027-04-09", status: "announced" }
     ]
   },
   {
-    id: "ectel27", country: "TBA", start: "2027-09-15", short: "EC-TEL", rank: "B", year: 2027, name: "European Conference on Technology Enhanced Learning",
-    topics: ["tel"], region: "Europe", place: "Venue TBA", dates: "Sep 2027",
-    url: "https://ea-tel.eu/",
+    id: "ectel27", country: "Germany", start: "2027-09-20", short: "EC-TEL", rank: "B", year: 2027, name: "European Conference on Technology Enhanced Learning",
+    topics: ["tel"], region: "Europe", place: "Cologne, Germany", dates: "20–24 Sep 2027",
+    url: "https://ea-tel.eu/organization/ectel-2027-announcement",
     deadlines: [
       { label: "Abstracts (mandatory)", date: "2027-03-15", status: "estimated", note: "Recent editions: abstracts mid-March, full papers two weeks later." },
       { label: "Full papers", date: "2027-03-29", status: "estimated" }
@@ -167,15 +169,15 @@ window.CONFERENCES = [
     ]
   },
   {
-    id: "bea27", country: "TBA", start: "2027-07-31", short: "BEA", year: 2027, name: "Workshop on Innovative Use of NLP for Building Educational Applications (at ACL)",
-    topics: ["aied"], region: "TBA", place: "With ACL 2027", dates: "31 Jul 2027",
-    url: "https://sig-edu.org/",
-    deadlines: [ { label: "Papers", date: "2027-04-17", status: "estimated", note: "Based on the 2025 deadline (17 Apr)." } ]
+    id: "bea27", country: "United States", start: "2027-06-01", short: "BEA", year: 2027, name: "Workshop on Innovative Use of NLP for Building Educational Applications (at NAACL)",
+    topics: ["aied"], region: "Americas", place: "With NAACL 2027, San Francisco, USA", dates: "Jun 2027 (TBD)",
+    url: "https://sig-edu.org/bea/2027",
+    deadlines: [ { label: "Papers", date: "2027-03-12", status: "estimated", note: "BEA 2027 moves to NAACL (early June), so the deadline should be earlier than BEA 2025's 17 Apr (with ACL in late July)." } ]
   },
   {
-    id: "aera28", country: "TBA", start: "2028-04-15", short: "AERA", year: 2028, name: "AERA Annual Meeting",
-    topics: ["edres"], region: "TBA", place: "Venue TBA", dates: "Apr 2028",
-    url: "https://www.aera.net/",
+    id: "aera28", country: "United States", start: "2028-04-19", short: "AERA", year: 2028, name: "AERA Annual Meeting",
+    topics: ["edres"], region: "Americas", place: "Philadelphia, USA", dates: "19–23 Apr 2028",
+    url: "https://www.aera.net/Events-Meetings/Annual-Meeting/Future-Annual-Meetings",
     deadlines: [ { label: "Paper & session submissions", date: "2027-07-23", status: "estimated", note: "AERA 2027 closed 24 Jul 2026." } ]
   },
   {
@@ -185,8 +187,8 @@ window.CONFERENCES = [
     deadlines: [ { label: "Abstracts", date: "2027-07-25", status: "estimated", note: "CESI 2026 abstracts closed 25 Jul 2026 (extended)." } ]
   },
   {
-    id: "cies28", country: "TBA", start: "2028-03-15", short: "CIES", year: 2028, name: "Comparative and International Education Society Annual Conference",
-    topics: ["comp"], region: "Americas", place: "Venue TBA", dates: "Spring 2028",
+    id: "cies28", country: "United States", start: "2028-04-08", short: "CIES", year: 2028, name: "Comparative and International Education Society Annual Conference",
+    topics: ["comp"], region: "Americas", place: "Seattle, USA", dates: "8–12 Apr 2028",
     url: "https://conference.cies.us/",
     deadlines: [ { label: "All proposals", date: "2027-09-02", time: "23:59", tz: "America/New_York", status: "estimated", note: "Recent CIES deadlines: 10 Sep 2024, 26 Aug 2025, 3 Sep 2026. No extensions are given." } ]
   },
@@ -198,10 +200,10 @@ window.CONFERENCES = [
     deadlines: [ { label: "Papers, posters & symposia", date: "2027-01-31", status: "announced", note: "Submissions open 1 Dec 2026." } ]
   },
   {
-    id: "bera27", country: "United Kingdom", start: "2027-09-07", short: "BERA", year: 2027, name: "British Educational Research Association Annual Conference",
-    topics: ["edres"], region: "Europe", place: "Venue TBA, UK", dates: "Sep 2027",
-    url: "https://www.bera.ac.uk/",
-    deadlines: [ { label: "Abstracts", date: "2027-01-31", tz: "Europe/London", status: "estimated", note: "BERA abstracts have closed on 31 January every recent year." } ]
+    id: "bera27", country: "United Kingdom", start: "2027-09-14", short: "BERA", year: 2027, name: "British Educational Research Association Annual Conference",
+    topics: ["edres"], region: "Europe", place: "University of Manchester, UK", dates: "14–16 Sep 2027",
+    url: "https://www.bera.ac.uk/conference/bera-conference-2027/abstract-submission",
+    deadlines: [ { label: "Abstracts", date: "2027-01-31", time: "23:59", tz: "Europe/London", status: "announced" } ]
   },
   {
     id: "pme50", country: "Japan", start: "2027-07-19", short: "PME", year: 2027, name: "Conference of the International Group for the Psychology of Mathematics Education (PME 50)",
@@ -260,9 +262,9 @@ window.CONFERENCES = [
     ]
   },
   {
-    id: "chi28", country: "TBA", start: "2028-04-24", short: "CHI", rank: "A*", year: 2028, name: "ACM CHI Conference on Human Factors in Computing Systems",
-    topics: ["cci"], region: "TBA", place: "Venue TBA", dates: "Spring 2028",
-    url: "https://sigchi.org/",
+    id: "chi28", country: "South Africa", start: "2028-04-24", short: "CHI", rank: "A*", year: 2028, name: "ACM CHI Conference on Human Factors in Computing Systems",
+    topics: ["cci"], region: "Africa", place: "Cape Town, South Africa", dates: "Spring 2028",
+    url: "https://chi.acm.org/",
     deadlines: [ { label: "Full papers", date: "2027-09-09", status: "estimated", note: "CHI papers closed 11 Sep 2025 (CHI 2026) and 10 Sep 2026 (CHI 2027)." } ]
   },
   // Recently closed (shown with "Show passed")
@@ -285,8 +287,8 @@ window.CONFERENCES = [
     deadlines: [ { label: "Proposals", date: "2026-08-15", time: "17:00", tz: "America/New_York", status: "announced", note: "Deadline was 5 pm in the submitter's local time." } ]
   },
   {
-    id: "cies27", country: "TBA", start: "2027-03-15", short: "CIES", year: 2027, name: "Comparative and International Education Society Annual Conference",
-    topics: ["comp"], region: "Americas", place: "See CIES site", dates: "Spring 2027",
+    id: "cies27", country: "United States", start: "2027-04-03", short: "CIES", year: 2027, name: "Comparative and International Education Society Annual Conference",
+    topics: ["comp"], region: "Americas", place: "Madison, Wisconsin, USA", dates: "3–7 Apr 2027",
     url: "https://conference.cies.us/",
     deadlines: [ { label: "All proposals", date: "2026-09-03", time: "23:59", tz: "America/New_York", status: "announced" } ]
   },
