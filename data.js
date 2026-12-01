@@ -1,7 +1,7 @@
 // Conference data. Each deadline: date (YYYY-MM-DD), time (HH:MM, default 23:59), tz ('AoE' | 'UTC' | IANA zone),
 // status: 'announced' (official site) | 'provisional' (tentative / third-party listing) | 'estimated' (from last year's pattern)
-// Last checked: 15 Nov 2026
-window.LAST_CHECKED = "2026-11-15";
+// Last checked: 1 Dec 2026
+window.LAST_CHECKED = "2026-12-01";
 window.TOPICS = {
   aied:  { label: "AI in education",            color: "#0F8A7E" },
   la:    { label: "Learning analytics & EDM",   color: "#4C57C9" },
@@ -45,9 +45,10 @@ window.CONFERENCES = [
     topics: ["tel"], region: "Europe", place: "Rome, Italy", dates: "16–18 Apr 2027",
     url: "https://csedu.scitevents.org/ImportantDates.aspx",
     deadlines: [
-      { label: "Regular papers (1st stage)", date: "2026-11-17", status: "announced" },
+      { label: "Regular papers (1st stage, extended)", date: "2026-12-01", status: "announced" },
       { label: "Workshop, special session, tutorial, demo & panel proposals", date: "2026-11-27", status: "announced" },
-      { label: "Position papers & regular papers (2nd stage)", date: "2026-12-21", status: "announced" }
+      { label: "Position papers & regular papers (2nd stage)", date: "2026-12-21", status: "announced" },
+      { label: "Workshop, special session & abstracts track papers", date: "2027-02-16", status: "announced" }
     ]
   },
   {
@@ -64,7 +65,7 @@ window.CONFERENCES = [
     topics: ["edres", "ls"], region: "Europe", place: "Queen's University Belfast, Northern Ireland", dates: "23–27 Aug 2027",
     url: "https://earli.org/events/earli2027",
     note: "JURE 2027 pre-conference: 21–22 Aug 2027.",
-    deadlines: [ { label: "Proposals", date: "2026-11-26", status: "announced", note: "The official page gives no time or time zone." } ]
+    deadlines: [ { label: "Proposals (extended)", date: "2026-12-02", status: "announced", note: "The official page gives no time or time zone." } ]
   },
   {
     id: "gccce27", country: "Singapore", start: "2027-05-31", short: "GCCCE", year: 2027, name: "Global Chinese Conference on Computers in Education",
@@ -90,9 +91,15 @@ window.CONFERENCES = [
   },
   {
     id: "idc27", country: "United States", start: "2027-06-21", short: "IDC", rank: "B", year: 2027, name: "ACM Interaction Design and Children",
-    topics: ["cci"], region: "Americas", place: "Seattle, USA", dates: "from 21 Jun 2027",
-    url: "https://idc.acm.org/",
-    deadlines: [ { label: "Full & short papers", date: "2027-01-18", status: "estimated", note: "IDC has usually closed in mid-to-late January." } ]
+    topics: ["cci"], region: "Americas", place: "University of Washington, Seattle, USA", dates: "21–24 Jun 2027",
+    url: "https://idc.acm.org/2027/calls/",
+    deadlines: [
+      { label: "Abstracts & author info (papers, pictorials)", date: "2027-01-18", status: "announced" },
+      { label: "Full & short papers, pictorials", date: "2027-01-25", status: "announced" },
+      { label: "Workshop proposals", date: "2027-02-01", status: "announced" },
+      { label: "Work-in-progress papers", date: "2027-03-22", status: "announced" },
+      { label: "Demos & doctoral consortium", date: "2027-03-29", status: "announced" }
+    ]
   },
   {
     id: "asee27", country: "Canada", start: "2027-06-20", short: "ASEE", year: 2027, name: "ASEE Annual Conference & Exposition",
@@ -106,8 +113,12 @@ window.CONFERENCES = [
   {
     id: "aied27", country: "Australia", start: "2027-07-18", short: "AIED", rank: "A", year: 2027, name: "International Conference on Artificial Intelligence in Education",
     topics: ["aied"], region: "Oceania", place: "Adelaide Convention Centre, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
-    url: "https://www.aied-conference.org/2027/",
-    deadlines: [ { label: "Full & short papers", date: "2027-02-01", status: "estimated", note: "AIED 2026 closed 2 Feb; 2025 on 19 Feb. The 2027 call is \"coming soon\"." } ]
+    url: "https://www.aied-conference.org/2027/important-dates",
+    note: "Dates for other tracks (Blue Sky, PIP, WideAIED, LBR, DC, workshops) will be announced in their calls.",
+    deadlines: [
+      { label: "Abstracts (main track)", date: "2027-01-22", status: "announced" },
+      { label: "Full papers (main track)", date: "2027-02-01", status: "announced" }
+    ]
   },
   {
     id: "las27", country: "Australia", start: "2027-07-18", short: "L@S", rank: "B", year: 2027, name: "ACM Conference on Learning @ Scale",
@@ -172,7 +183,7 @@ window.CONFERENCES = [
     id: "bea27", country: "United States", start: "2027-06-01", short: "BEA", year: 2027, name: "Workshop on Innovative Use of NLP for Building Educational Applications (at NAACL)",
     topics: ["aied"], region: "Americas", place: "With NAACL 2027, San Francisco, USA", dates: "Jun 2027 (TBD)",
     url: "https://sig-edu.org/bea/2027",
-    deadlines: [ { label: "Papers", date: "2027-03-12", status: "estimated", note: "BEA 2027 moves to NAACL (early June), so the deadline should be earlier than BEA 2025's 17 Apr (with ACL in late July)." } ]
+    deadlines: [ { label: "Papers", date: "2027-02-05", status: "announced" } ]
   },
   {
     id: "aera28", country: "United States", start: "2028-04-19", short: "AERA", year: 2028, name: "AERA Annual Meeting",
