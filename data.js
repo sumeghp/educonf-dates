@@ -1,7 +1,7 @@
 // Conference data. Each deadline: date (YYYY-MM-DD), time (HH:MM, default 23:59), tz ('AoE' | 'UTC' | IANA zone),
 // status: 'announced' (official site) | 'provisional' (tentative / third-party listing) | 'estimated' (from last year's pattern)
-// Last checked: 1 Dec 2026
-window.LAST_CHECKED = "2026-12-01";
+// Last checked: 15 Dec 2026
+window.LAST_CHECKED = "2026-12-15";
 window.TOPICS = {
   aied:  { label: "AI in education",            color: "#0F8A7E" },
   la:    { label: "Learning analytics & EDM",   color: "#4C57C9" },
@@ -54,10 +54,10 @@ window.CONFERENCES = [
   {
     id: "educon27", country: "Romania", start: "2027-04-05", short: "EDUCON", rank: "C", year: 2027, name: "IEEE Global Engineering Education Conference",
     topics: ["engd"], region: "Europe", place: "Politehnica University of Timișoara, Romania", dates: "5–9 Apr 2027",
-    url: "https://educon-conference.org/2027",
+    url: "https://educon-conference.org/2027/authors/call-for-papers",
     deadlines: [
       { label: "Abstracts (all paper formats)", date: "2026-10-30", status: "announced" },
-      { label: "Preliminary papers", date: "2026-12-07", status: "announced" }
+      { label: "Preliminary papers; full workshop & panel proposals", date: "2026-12-14", status: "announced" }
     ]
   },
   {
@@ -71,7 +71,7 @@ window.CONFERENCES = [
     id: "gccce27", country: "Singapore", start: "2027-05-31", short: "GCCCE", year: 2027, name: "Global Chinese Conference on Computers in Education",
     topics: ["tel"], region: "Asia", place: "Singapore University of Social Sciences, Singapore", dates: "31 May – 3 Jun 2027",
     url: "https://www.suss.edu.sg/gccce2027",
-    deadlines: [ { label: "Papers", date: "2026-12-15", status: "announced" } ]
+    deadlines: [ { label: "Papers (extended)", date: "2027-01-06", status: "announced", note: "Main conference, English Paper Track and Doctoral Student Forum. No time zone given." } ]
   },
   {
     id: "iticse27", country: "United Kingdom", start: "2027-07-12", short: "ITiCSE", rank: "B", year: 2027, name: "ACM Innovation and Technology in Computer Science Education",
@@ -79,7 +79,9 @@ window.CONFERENCES = [
     url: "https://iticse.acm.org/2027/",
     deadlines: [
       { label: "Abstracts (mandatory)", date: "2027-01-11", status: "announced" },
-      { label: "Full papers", date: "2027-01-18", status: "announced" }
+      { label: "Working group proposals", date: "2027-01-11", status: "announced" },
+      { label: "Full papers", date: "2027-01-18", status: "announced" },
+      { label: "Panels, posters, tips/techniques/courseware & doctoral consortium", date: "2027-03-15", status: "announced" }
     ]
   },
   {
@@ -98,7 +100,8 @@ window.CONFERENCES = [
       { label: "Full & short papers, pictorials", date: "2027-01-25", status: "announced" },
       { label: "Workshop proposals", date: "2027-02-01", status: "announced" },
       { label: "Work-in-progress papers", date: "2027-03-22", status: "announced" },
-      { label: "Demos & doctoral consortium", date: "2027-03-29", status: "announced" }
+      { label: "Demos & doctoral consortium", date: "2027-03-29", status: "announced" },
+      { label: "Research & design challenge", date: "2027-04-12", status: "announced" }
     ]
   },
   {
@@ -125,8 +128,8 @@ window.CONFERENCES = [
     topics: ["la", "tel"], region: "Oceania", place: "Adelaide, Australia (Festival of Learning)", dates: "18–23 Jul 2027",
     url: "https://learningatscale.hosting.acm.org/las2027/call-for-papers/",
     deadlines: [
-      { label: "Abstracts (research & WiP)", date: "2027-01-22", status: "announced", note: "Deadlines are final, with no extensions." },
-      { label: "Research papers", date: "2027-01-29", status: "announced" },
+      { label: "Abstracts (research & WiP)", date: "2027-01-30", status: "announced", note: "Deadlines are final, with no extensions." },
+      { label: "Research & WiP papers", date: "2027-02-06", status: "announced" },
       { label: "Demo papers", date: "2027-04-14", status: "announced" }
     ]
   },
@@ -147,10 +150,11 @@ window.CONFERENCES = [
     deadlines: [ { label: "Abstracts", date: "2027-02-01", status: "estimated", note: "FIE 2026 abstracts were due 26 Jan, extended to 2 Feb." } ]
   },
   {
-    id: "aect27", country: "TBA", start: "2027-10-20", short: "AECT", year: 2027, name: "AECT International Convention",
-    topics: ["tel", "edres"], region: "Americas", place: "Venue TBA", dates: "Autumn 2027",
-    url: "https://aect.org/",
-    deadlines: [ { label: "Proposals", date: "2027-02-16", tz: "America/Los_Angeles", status: "estimated", note: "AECT 2026 proposals closed 16 Feb, 11:59 pm Pacific, with no extension." } ]
+    id: "aect27", country: "United States", start: "2027-11-09", short: "AECT", year: 2027, name: "AECT International Convention",
+    topics: ["tel", "edres"], region: "Americas", place: "Chicago, Illinois, USA", dates: "9–13 Nov 2027",
+    url: "https://www.aect.org/events/convention/proposals",
+    note: "Dates may be subject to change. Submission system opens 4 Jan 2027.",
+    deadlines: [ { label: "Proposals", date: "2027-02-17", time: "23:59", tz: "America/Los_Angeles", status: "announced", note: "No deadline extension." } ]
   },
   {
     id: "icer27", country: "United States", start: "2027-08-02", short: "ICER", rank: "A", year: 2027, name: "ACM International Computing Education Research",
@@ -173,10 +177,11 @@ window.CONFERENCES = [
   {
     id: "comped27", country: "Brazil", start: "2027-09-28", short: "CompEd", year: 2027, name: "ACM Global Computing Education Conference",
     topics: ["csed"], region: "Americas", place: "Insper, São Paulo, Brazil", dates: "28 Sep – 2 Oct 2027",
-    url: "https://comped.acm.org/2027/",
+    url: "https://comped.acm.org/2027/call-for-submissions/",
     deadlines: [
-      { label: "Abstracts", date: "2027-03-17", status: "estimated", note: "CompEd 2025: abstracts 17 Mar, papers 24 Mar." },
-      { label: "Full papers", date: "2027-03-24", status: "estimated" }
+      { label: "Abstracts (regular papers)", date: "2027-03-15", status: "announced" },
+      { label: "Working group & panel proposals", date: "2027-03-15", status: "announced" },
+      { label: "Full papers", date: "2027-04-12", status: "announced" }
     ]
   },
   {
@@ -277,6 +282,33 @@ window.CONFERENCES = [
     topics: ["cci"], region: "Africa", place: "Cape Town, South Africa", dates: "Spring 2028",
     url: "https://chi.acm.org/",
     deadlines: [ { label: "Full papers", date: "2027-09-09", status: "estimated", note: "CHI papers closed 11 Sep 2025 (CHI 2026) and 10 Sep 2026 (CHI 2027)." } ]
+  },
+  {
+    id: "lak28", country: "TBA", start: "2028-03-13", short: "LAK", rank: "A", year: 2028, name: "International Conference on Learning Analytics & Knowledge",
+    topics: ["la"], region: "TBA", place: "Venue TBA", dates: "Spring 2028",
+    url: "https://www.solaresearch.org/events/lak/",
+    deadlines: [ { label: "Full & short papers", date: "2027-09-27", status: "estimated", note: "LAK papers closed 23 Sep 2024 (LAK25), 29 Sep 2025 (LAK26) and 28 Sep 2026 (LAK27, abstracts a week earlier)." } ]
+  },
+  {
+    id: "isls28", country: "TBA", start: "2028-06-12", short: "ISLS", year: 2028, name: "ISLS Annual Meeting (ICLS + CSCL)",
+    topics: ["ls"], region: "TBA", place: "Venue TBA", dates: "Jun 2028",
+    url: "https://www.isls.org/",
+    deadlines: [ { label: "Papers, posters, symposia", date: "2027-10-15", status: "estimated", note: "ISLS 2027: drafts 9 Oct 2026, final papers 21 Oct 2026. ISLS 2026 papers were due in early Oct 2025." } ]
+  },
+  {
+    id: "educon28", country: "TBA", start: "2028-04-10", short: "EDUCON", rank: "C", year: 2028, name: "IEEE Global Engineering Education Conference",
+    topics: ["engd"], region: "TBA", place: "Venue TBA (IEEE Region 8: Europe, Middle East, Africa)", dates: "Spring 2028",
+    url: "https://educon-conference.org/",
+    deadlines: [
+      { label: "Abstracts (all paper formats)", date: "2027-10-15", status: "estimated", note: "EDUCON abstracts closed 8 Oct 2024, 29 Sep 2025 and 30 Oct 2026." },
+      { label: "Preliminary papers", date: "2027-11-30", status: "estimated", note: "Preliminary/full papers closed 15 Nov 2024, 10 Nov 2025 and 14 Dec 2026." }
+    ]
+  },
+  {
+    id: "earli29", country: "TBA", start: "2029-08-27", short: "EARLI", year: 2029, name: "EARLI Biennial Conference",
+    topics: ["edres", "ls"], region: "Europe", place: "Venue TBA", dates: "Late Aug 2029",
+    url: "https://www.earli.org/calendar",
+    deadlines: [ { label: "Proposals", date: "2028-11-15", status: "estimated", note: "EARLI is biennial. Proposals closed 5 Nov 2024 (EARLI 2025) and 2 Dec 2026 (EARLI 2027, extended)." } ]
   },
   // Recently closed (shown with "Show passed")
   {
